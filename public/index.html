@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stack Burg — Stacked Differently | Nandyal</title>
+<meta name="description" content="Stack Burg, Nandyal: stacked burgers, pizzas, golden momos, loaded fries, wraps, thick shakes, mojitos and sundaes. Stacked differently.">
+<link rel="canonical" href="https://stackburg.com/">
+<meta name="theme-color" content="#140906">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stack Burg">
+<meta property="og:title" content="Stack Burg — Stacked Differently | Nandyal">
+<meta property="og:description" content="Stack Burg, Nandyal: stacked burgers, pizzas, golden momos, loaded fries, wraps, thick shakes, mojitos and sundaes. Stacked differently.">
+<meta property="og:url" content="https://stackburg.com/">
+<meta property="og:image" content="https://stackburg.com/assets/og/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stack Burg — Stacked Differently | Nandyal">
+<meta name="twitter:description" content="Stack Burg, Nandyal: stacked burgers, pizzas, golden momos, loaded fries, wraps, thick shakes, mojitos and sundaes. Stacked differently.">
+<meta name="twitter:image" content="https://stackburg.com/assets/og/og-home.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/bowlby-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="/assets/vendor/three.module.min.js">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Stack Burg", "url": "https://stackburg.com/", "image": "https://stackburg.com/assets/og/og-home.jpg", "logo": "https://stackburg.com/assets/brand/logo.png", "servesCuisine": ["Burgers", "Pizza", "Momos", "Fast food", "Desserts"], "slogan": "Stacked differently", "telephone": "+91 90637 46260", "email": "info@stackburg.com", "hasMenu": "https://stackburg.com/menu", "address": {"@type": "PostalAddress", "streetAddress": "Padmavati Nagar Rd, Saleem Nagar", "addressLocality": "Nandyala", "addressRegion": "Andhra Pradesh", "postalCode": "518501", "addressCountry": "IN"}}</script>
+<style>
+@font-face{font-family:'Bowlby One';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/bowlby-one-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/poppins-latin-300-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/poppins-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/poppins-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/poppins-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/poppins-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<style>
+:root{
+  --bg:#140906; --bg2:#1E0F09; --orange:#F15A24; --cream:#FFE7B3; --yellow:#F9D877; --muted:#D9BB8A; --line:rgba(255,231,179,.14);
+  --display:'Bowlby One', 'Poppins', sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--cream);font-family:Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden}
+a{color:inherit}
+img{display:block}
+
+/* layers: background (z0) → giant type (z1) → WebGL (z2) → content (z3) */
+.bg{position:fixed;inset:0;z-index:0;background:
+  radial-gradient(60vw 60vw at 72% 42%, rgba(241,90,36,.30), transparent 60%),
+  radial-gradient(50vw 40vw at 15% 90%, rgba(249,216,119,.08), transparent 60%),
+  linear-gradient(180deg,#1b0c07 0%, #120705 100%)}
+.bg::after{content:"";position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
+.giant{position:fixed;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:center;align-items:center;pointer-events:none;
+  font-family:var(--display);line-height:.8;text-transform:uppercase;letter-spacing:-.02em;user-select:none;will-change:transform,opacity}
+.giant span{font-size:clamp(120px,24vw,420px);color:transparent;-webkit-text-stroke:1.5px rgba(255,231,179,.13)}
+.giant span.fill{color:rgba(241,90,36,.10);-webkit-text-stroke:0}
+#gl{position:fixed;inset:0;z-index:2;width:100vw;height:100vh;display:block;pointer-events:none}
+main{position:relative;z-index:3}
+
+/* loader */
+#loader{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .9s ease, visibility .9s}
+#loader.done{opacity:0;visibility:hidden}
+#loader img{width:96px;height:auto;animation:bob 1.6s ease-in-out infinite}
+#loader .bar{width:180px;height:3px;border-radius:3px;background:rgba(255,231,179,.12);overflow:hidden}
+#loader .bar i{display:block;height:100%;width:0;background:var(--orange);transition:width .3s}
+#loader small{font-size:12px;letter-spacing:.32em;color:var(--muted)}
+@keyframes bob{50%{transform:translateY(-8px)}}
+
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px clamp(18px,4vw,56px);
+  transition:background .4s, backdrop-filter .4s}
+header.scrolled{background:rgba(20,9,6,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header img{height:44px;width:auto}
+header nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,34px);font-size:14px;font-weight:500}
+header nav a{text-decoration:none;opacity:.85;padding:10px 0}
+header nav a:hover{opacity:1;color:var(--yellow)}
+.pill{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;border-radius:999px;padding:14px 26px;transition:transform .2s, background .2s, color .2s;cursor:pointer;border:0;font-family:inherit;font-size:15px}
+.pill:hover{transform:translateY(-2px)}
+.pill.solid{background:var(--orange);color:#1a0b06}
+.pill.solid:hover{background:var(--yellow)}
+.pill.ghost{border:1.5px solid rgba(255,231,179,.5);color:var(--cream)}
+.pill.ghost:hover{border-color:var(--cream)}
+header .pill{padding:11px 20px;font-size:14px;opacity:1}
+@media (max-width:760px){header nav a:not(.pill){display:none}}
+
+/* sections */
+section{min-height:100vh;padding:120px clamp(20px,6vw,96px);display:flex;align-items:center;position:relative}
+.wrap{width:100%;max-width:1320px;margin:0 auto;display:flex}
+.col{max-width:560px;display:flex;flex-direction:column;gap:26px}
+.right .wrap{justify-content:flex-end}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:600;letter-spacing:.3em;color:var(--yellow);text-transform:uppercase}
+.eyebrow::before{content:"";width:34px;height:1.5px;background:var(--orange)}
+h1,h2{font-family:var(--display);font-weight:400;text-transform:uppercase;margin:0;line-height:.9;letter-spacing:-.01em}
+h1{font-size:clamp(56px,8.4vw,132px)}
+h2{font-size:clamp(42px,5.6vw,88px)}
+.o{color:var(--orange)}
+p.lead{font-size:clamp(17px,1.4vw,20px);line-height:1.65;color:var(--muted);margin:0;font-weight:300}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.7,.2,1), transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}.reveal.d4{transition-delay:.4s}
+
+/* countdown */
+.count{display:flex;gap:10px;flex-wrap:wrap}
+.count div{min-width:92px;padding:16px 10px 12px;border-radius:18px;background:rgba(255,231,179,.05);border:1px solid var(--line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;flex-direction:column;align-items:center}
+.count b{font-family:var(--display);font-weight:400;font-size:40px;line-height:1.05;font-variant-numeric:tabular-nums}
+.count small{font-size:10.5px;letter-spacing:.26em;color:var(--yellow);font-weight:600}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+.scrollhint{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-size:11px;letter-spacing:.3em;color:var(--muted)}
+.scrollhint i{width:1.5px;height:44px;background:linear-gradient(var(--orange),transparent);animation:drip 1.8s ease-in-out infinite;transform-origin:top}
+@keyframes drip{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+/* layers list */
+.layers{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.layers li{display:grid;grid-template-columns:56px 1fr;gap:4px 14px;padding:18px 0;border-top:1px solid var(--line);transition:opacity .4s}
+.layers li:last-child{border-bottom:1px solid var(--line)}
+.layers .n{font-family:var(--display);color:var(--orange);font-size:22px;grid-row:span 2}
+.layers b{font-size:19px;font-weight:600}
+.layers span{font-size:14.5px;color:var(--muted);font-weight:300}
+
+
+/* layer labels */
+#labels{position:fixed;inset:0;z-index:3;pointer-events:none}
+.lab{position:absolute;left:0;top:0;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.04em;white-space:nowrap;opacity:0;transition:opacity .35s;will-change:transform}
+.lab i{display:block;height:1px;background:linear-gradient(90deg,rgba(255,231,179,.75),rgba(255,231,179,.25))}
+.lab b{width:7px;height:7px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px rgba(241,90,36,.22);flex:none}
+.lab span{background:rgba(20,9,6,.6);border:1px solid var(--line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:7px 12px;border-radius:999px}
+.lab.l{flex-direction:row-reverse}
+.lab.l i{background:linear-gradient(270deg,rgba(255,231,179,.75),rgba(255,231,179,.25))}
+@media (max-width:900px){.lab{font-size:11px;gap:6px}.lab span{padding:5px 9px}}
+/* menu */
+.menu{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;width:100%;max-width:1000px}
+.mi{position:relative;display:flex;flex-direction:column;gap:8px;padding:24px 22px 22px;border-radius:24px;background:rgba(30,15,9,.42);border:1px solid rgba(255,231,179,.14);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);transition:transform .35s cubic-bezier(.2,.7,.2,1), border-color .35s, background .35s}
+.mi:hover{transform:translateY(-6px);border-color:rgba(241,90,36,.7);background:rgba(241,90,36,.14)}
+.mi svg{width:42px;height:42px;color:var(--orange);margin-bottom:8px}
+.mi .num{position:absolute;top:22px;right:22px;font-size:12px;letter-spacing:.2em;color:var(--muted)}
+.mi b{font-family:var(--display);font-weight:400;font-size:24px;text-transform:uppercase;line-height:1.05}
+.mi .d{font-size:14px;line-height:1.55;color:var(--muted);font-weight:300}
+.menu li:first-child .mi{background:rgba(241,90,36,.88);border-color:var(--orange);color:#1a0b06}
+.menu li:first-child .mi svg,.menu li:first-child .mi .num,.menu li:first-child .mi .d,.menu li:first-child .mi .go{color:#2a1208}
+#menu{flex-direction:column;justify-content:center;padding-bottom:0}
+.marquee{width:100vw;margin:80px calc(-1*clamp(20px,6vw,96px)) 0;overflow:hidden;border-block:1px solid var(--line);background:rgba(20,9,6,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.marquee div{display:flex;gap:34px;align-items:center;white-space:nowrap;padding:22px 0;width:max-content;animation:mq 38s linear infinite;font-family:var(--display);text-transform:uppercase;font-size:clamp(28px,3.4vw,48px)}
+.marquee span:nth-child(4n+1){color:var(--orange)}
+.marquee i{font-style:normal;color:var(--yellow);font-size:.5em}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.marquee div{animation:none}}
+
+.menu li{display:flex}
+.mi{flex:1;color:inherit;text-decoration:none}
+.mi .go{margin-top:auto;padding-top:10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);opacity:0;transform:translateY(4px);transition:opacity .3s,transform .3s}
+.mi:hover .go,.mi:focus-visible .go{opacity:1;transform:none}
+@media (hover:none){.mi .go{opacity:1;transform:none}}
+.mi:focus-visible,.pill:focus-visible,header a:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+[hidden]{display:none!important}
+/* about */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stats div{border-top:2px solid var(--orange);padding-top:14px;display:flex;flex-direction:column;gap:4px}
+.stats b{font-family:var(--display);font-weight:400;font-size:22px;text-transform:uppercase}
+.stats span{font-size:13px;color:var(--muted)}
+.unit{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.2em;color:var(--muted)}
+.unit strong{font-family:var(--display);font-weight:400;letter-spacing:.02em;font-size:22px;color:var(--cream)}
+
+/* inauguration card */
+.card{width:100%;max-width:620px;border-radius:32px;padding:clamp(26px,3.4vw,44px);
+  background:linear-gradient(160deg, rgba(255,231,179,.09), rgba(255,231,179,.02));border:1px solid rgba(255,231,179,.16);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 40px 120px rgba(0,0,0,.45);display:flex;flex-direction:column;gap:28px}
+.datebig{display:flex;align-items:flex-end;gap:22px;flex-wrap:wrap}
+.datebig .d{font-family:var(--display);font-size:clamp(110px,12vw,170px);line-height:.78;color:var(--orange)}
+.datebig .m{display:flex;flex-direction:column;gap:4px;padding-bottom:6px}
+.datebig .m b{font-size:24px;font-weight:700}
+.datebig .m span{font-size:15px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tile{border-radius:20px;background:rgba(20,9,6,.55);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:6px}
+.tile small{font-size:11px;letter-spacing:.26em;color:var(--yellow);font-weight:600}
+.tile b{font-size:20px;font-weight:600}
+.tile.guest b{font-family:var(--display);font-weight:400;font-size:28px;color:var(--cream)}
+.venue{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.venue img{width:112px;height:112px;border-radius:14px;image-rendering:pixelated}
+.venue .t{display:flex;flex-direction:column;gap:10px;flex:1;min-width:200px}
+.phones{display:flex;gap:10px 26px;flex-wrap:wrap;font-size:20px;font-weight:600}
+.phones a{text-decoration:none;padding:6px 0}
+.phones a:hover{color:var(--yellow)}
+
+/* finale */
+#finale .wrap{justify-content:center;text-align:center}
+#finale .col{align-items:center;max-width:820px}
+#finale h2{font-size:clamp(48px,7.6vw,128px)}
+#finale{align-items:flex-end;padding-bottom:90px}
+#finale::after{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(180deg,rgba(20,9,6,0),rgba(20,9,6,.92) 55%);z-index:-1;pointer-events:none}
+#finale .wrap{position:relative;z-index:1}
+
+footer{position:relative;z-index:3;border-top:1px solid var(--line);background:rgba(20,9,6,.85);padding:34px clamp(20px,6vw,96px);display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+footer img{height:38px;width:auto}
+footer{align-items:flex-start!important}
+.f-brand{display:flex;flex-direction:column;gap:10px}
+.f-col{display:flex;flex-direction:column;gap:6px;font-style:normal;line-height:1.55}
+.f-col a{text-decoration:none;color:var(--cream)} .f-col a:hover{color:var(--yellow)}
+.f-legal{flex-basis:100%;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+
+/* progress rail */
+.rail{position:fixed;right:clamp(14px,2vw,30px);top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:14px}
+.rail a{width:10px;height:10px;border-radius:50%;border:1.5px solid rgba(255,231,179,.45);display:block;transition:all .3s;position:relative}
+.rail a.on{background:var(--orange);border-color:var(--orange);transform:scale(1.3)}
+.rail a span{position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:11px;letter-spacing:.2em;white-space:nowrap;opacity:0;transition:opacity .3s;color:var(--cream);text-transform:uppercase}
+.rail a:hover span,.rail a.on span{opacity:.8}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+@media (max-width:900px){
+  section{align-items:flex-end;padding-top:56vh;padding-bottom:80px}
+  #hero{padding-top:44vh}
+  .right .wrap{justify-content:flex-start}
+  .col{max-width:none}
+  .col,.card{background:linear-gradient(180deg, rgba(20,9,6,0), rgba(20,9,6,.0))}
+  .rail{display:none}
+  .stats{grid-template-columns:1fr}
+  .grid2{grid-template-columns:1fr}
+  .giant span{font-size:34vw}
+  .scrollhint{display:none}
+  .count div{min-width:72px}.count b{font-size:32px}
+}
+@media (prefers-reduced-motion: reduce){.reveal{transition:none;opacity:1;transform:none}}
+</style>
+<script type="importmap">
+{"imports":{"three":"/assets/vendor/three.module.min.js"}}
+</script>
+</head>
+<body>
+
+<div id="loader" aria-hidden="true">
+  <img src="/assets/brand/monogram.webp" alt="" width="96" height="98">
+  <div class="bar"><i id="lbar"></i></div>
+  <small>STACKING UP</small>
+</div>
+
+<div class="bg" aria-hidden="true"></div>
+<div class="giant" id="giant" aria-hidden="true"><span>Stack</span><span class="fill">Burg</span></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header id="hdr">
+  <a href="/" aria-label="Stack Burg home"><img src="/assets/brand/logo.webp" alt="Stack Burg" width="147" height="44"></a>
+  <nav aria-label="Main">
+    <a href="#layers">The stack</a>
+    <a href="#menu">What we serve</a>
+    <a href="#about">About</a>
+    <a href="#inauguration">Inauguration</a>
+    <a href="https://maps.app.goo.gl/Gm994Yq3D2cfevZJ7" target="_blank" rel="noopener">Find us</a>
+    <a class="pill solid" href="/menu">View menu</a>
+  </nav>
+</header>
+
+<nav class="rail" aria-label="Sections">
+  <a href="#hero" class="on"><span>Launch</span><i class="vh">Launch</i></a>
+  <a href="#layers"><span>The stack</span><i class="vh">The stack</i></a>
+  <a href="#menu"><span>Menu</span><i class="vh">Menu</i></a>
+  <a href="#about"><span>About</span><i class="vh">About</i></a>
+  <a href="#inauguration"><span>Inauguration</span><i class="vh">Inauguration</i></a>
+  <a href="#finale"><span>See you</span><i class="vh">See you</i></a>
+</nav>
+
+<main>
+  <!-- 1 HERO -->
+  <section id="hero" data-k="0">
+    <div class="wrap">
+      <div class="col">
+        <span class="eyebrow reveal" data-soon>Launching soon · 29 Nov 2026</span><span class="eyebrow reveal" data-open hidden>Now open · Nandyal</span>
+        <h1 class="reveal d1">Something<br>big is<br><span class="o">stacking up.</span></h1>
+        <p class="lead reveal d2">Burgers, pizza, momos, thick shakes, sundaes and more, all stacked differently.<span data-soon> Our doors open in</span><span data-open hidden> Our doors are open. Come hungry.</span></p>
+        <div class="count reveal d3" data-soon role="timer" aria-live="off" aria-label="Countdown to the grand opening">
+          <div><b id="cd-d">00</b><small>DAYS</small></div>
+          <div><b id="cd-h">00</b><small>HOURS</small></div>
+          <div><b id="cd-m">00</b><small>MINS</small></div>
+          <div><b id="cd-s">00</b><small>SECS</small></div>
+        </div>
+        <div class="cta reveal d4">
+          <a class="pill solid" href="/menu">View the menu</a>
+          <a class="pill ghost" href="#inauguration" data-soon>Inauguration details</a>
+          <a class="pill ghost" href="#layers" data-open hidden>Pull it apart ↓</a>
+        </div>
+      </div>
+    </div>
+    <div class="scrollhint" aria-hidden="true"><i></i>SCROLL</div>
+  </section>
+
+  <!-- 2 LAYERS -->
+  <section id="layers" data-k="1">
+    <div class="wrap">
+      <div class="col">
+        <span class="eyebrow reveal">Pulled apart</span>
+        <h2 class="reveal d1">Every layer,<br><span class="o">on show.</span></h2>
+        <p class="lead reveal d2">Keep scrolling and the stack comes apart. Nine layers, nothing hidden.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" data-k="2">
+    <div class="wrap" style="flex-direction:column;gap:44px">
+      <div class="col" style="max-width:640px">
+        <span class="eyebrow reveal">What we serve</span>
+        <h2 class="reveal d1">More than<br><span class="o">burgers.</span></h2>
+        <p class="lead reveal d2">Burgers lead the stack, but the menu goes much further. Tap any category to open it in the full menu.</p>
+      </div>
+      <ul class="menu" aria-label="Menu categories">
+          <li><a class="mi reveal d1" href="/menu#p15"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a8 6 0 0 1 16 0z"/><path d="M3.5 14h17"/><path d="M4 17h16a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17z"/><path d="M9 8h.01M12 7h.01M15 8h.01"/></svg><span class="num">01</span><b>Burgers</b><span class="d">The O.G. Stack, the Mutton Smash and the full stack line-up.</span><span class="go" aria-hidden="true">View in menu →</span></a></li>
+          <li><a class="mi reveal d2" href="/menu#p11"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3.5 6.5a14 14 0 0 1 17 0z"/><path d="M5.2 9.3a11 11 0 0 1 13.6 0"/><circle cx="10" cy="12" r="1.2"/><circle cx="14" cy="11.5" r="1.2"/><circle cx="12" cy="16" r="1.1"/></svg><span class="num">02</span><b>Pizzas</b><span class="d">Round 9-inch pizzas and cheesy pocket pizzas.</span><span class="go" aria-hidden="true">View in menu →</span></a></li>
+          <li><a class="mi reveal d3" href="/menu#p4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 16.5c0-4.5 3.8-8.5 8.5-8.5s8.5 4 8.5 8.5z"/><path d="M12 8c-.8-1.6-.6-3 .2-4.5"/><path d="M9 9.2c.5 2 .5 4-.2 6M15 9.2c-.5 2-.5 4 .2 6M12 8.5v7"/><path d="M2.5 19.5h19"/></svg><span class="num">03</span><b>Golden momos</b><span class="d">Crispy fried momos in six flavours, veg, chicken or paneer.</span><span class="go" aria-hidden="true">View in menu →</span></a></li>
+          <li><a class="mi reveal d4" href="/menu#p6"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c3-1 5-4 6-8s3-6 6-7"/><path d="M8 20c3-1 5-4 6-8s2.5-5.5 5.5-6.5"/><path d="M4.5 15.5l2 1M7 11.5l2 1M9.5 7.5l2 1"/></svg><span class="num">04</span><b>Crispy bites</b><span class="d">Melt sticks, hot strips, glazed tenders and pops.</span><span class="go" aria-hidden="true">View in menu →</span></a></li>
+          <li><a class="mi reveal d1" href="/menu#p7"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10h12l-1.5 11h-9z"/><path d="M8 10 7 3.5M10.5 10 10 2.5M13.5 10 14 3M16 10l1.2-5.5"/><path d="M8.5 15c1 .8 2.2.8 3.5 0s2.5-.8 3.5 0"/></svg><span class="num">05</span><b>Loaded fries</b><span class="d">Golden fries, piled high and melted down.</span><span class="go" aria-hidden="true">View in menu →</span></a></li>
+          <li><a class="mi reveal d2" href="/menu#p9"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 7 0 0 1-18 0z"/><path d="M8.5 18 8 21h8l-.5-3"/><path d="M7 8c1-2 3-2 4 0M13 7.5c1-2 3-2 4 0"/></svg><span class="num">06</span><b>Mac & pasta</b><span class="d">Mac n' cheese and creamy or fiery penne.</span><span class="go" aria-hidden="true">View in menu →</span></a></li>
+          <li><a class="mi reveal d3" href="/menu#p13"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21 4 6l14-3 2 4z"/><path d="M4 6l16 1"/><path d="M8.5 9.5c1.5.6 3 .5 4.5-.3M9.5 13c1.3.5 2.6.4 3.8-.2"/></svg><span class="num">07</span><b>Wraps</b><span class="d">Crispy, saucy and rolled up to go.</span><span class="go" aria-hidden="true">View in menu →</span></a></li>
+          <li><a class="mi reveal d4" href="/menu#p14"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15 12 5l9 10z"/><path d="M3 15h18v2.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M6.5 12.5c1.5.8 3 .8 4.5 0s3-.8 4.5 0 2 .6 2.5.4"/></svg><span class="num">08</span><b>Sandwiches</b><span class="d">Triple-layered clubs and toasted classics.</span><span class="go" aria-hidden="true">View in menu →</span></a></li>
+          <li><a class="mi reveal d1" href="/menu#p18"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16l-8 9z"/><path d="M12 13v7M8 20h8"/><circle cx="17.5" cy="5.5" r="2.2"/><path d="M6.5 6.8h11"/></svg><span class="num">09</span><b>Mocktails</b><span class="d">Bright, fruity and built to be photographed.</span><span class="go" aria-hidden="true">View in menu →</span></a></li>
+          <li><a class="mi reveal d2" href="/menu#p19"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12l-1.5 17h-9z"/><path d="M13 4l2.5-2"/><path d="M6.6 10h10.8"/><path d="M9 14.5a2.2 2.2 0 0 1 3.5 0 2.2 2.2 0 0 1-3.5 0z"/><path d="M13.5 17c.8-1.5 2-2 3-1.8-.3 1.2-1.3 2-3 1.8z"/></svg><span class="num">10</span><b>Mojitos & iced teas</b><span class="d">Fresh, fizzy and ice-cold.</span><span class="go" aria-hidden="true">View in menu →</span></a></li>
+          <li><a class="mi reveal d3" href="/menu#p21"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c-.6 1 .6 2 0 3M12 3c-.6 1 .6 2 0 3"/></svg><span class="num">11</span><b>Coffee & bubble tea</b><span class="d">Espresso bar classics and bubble teas.</span><span class="go" aria-hidden="true">View in menu →</span></a></li>
+          <li><a class="mi reveal d4" href="/menu#p23"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9h10l-1.3 12H8.3z"/><path d="M6.5 9a5.5 3.5 0 0 1 11 0"/><path d="M14 6l2-4"/><path d="M7.6 13h8.8"/></svg><span class="num">12</span><b>Thick shakes</b><span class="d">Caramel cashew, Nutella, Oreo and more.</span><span class="go" aria-hidden="true">View in menu →</span></a></li>
+          <li><a class="mi reveal d1" href="/menu#p22"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16a8 6 0 0 1-16 0z"/><path d="M12 18v3M9 21h6"/><path d="M6.5 12a3 3 0 0 1 5.5-2 3 3 0 0 1 5.5 2"/><circle cx="12" cy="6.5" r="1.4"/><path d="M12 5.1c.3-1 .9-1.6 1.8-1.9"/></svg><span class="num">13</span><b>Sundaes</b><span class="d">Classic sundaes for a sweet finish.</span><span class="go" aria-hidden="true">View in menu →</span></a></li>
+      </ul>
+      <a class="pill solid reveal" href="/menu" style="align-self:flex-start">Open the full menu →</a>
+    </div>
+    <div class="marquee" aria-hidden="true"><div><span>Burgers</span><i>✦</i> <span>Pizzas</span><i>✦</i> <span>Golden momos</span><i>✦</i> <span>Crispy bites</span><i>✦</i> <span>Loaded fries</span><i>✦</i> <span>Mac & pasta</span><i>✦</i> <span>Wraps</span><i>✦</i> <span>Sandwiches</span><i>✦</i> <span>Mocktails</span><i>✦</i> <span>Mojitos & iced teas</span><i>✦</i> <span>Coffee & bubble tea</span><i>✦</i> <span>Thick shakes</span><i>✦</i> <span>Sundaes</span><i>✦</i> <span>Burgers</span><i>✦</i> <span>Pizzas</span><i>✦</i> <span>Golden momos</span><i>✦</i> <span>Crispy bites</span><i>✦</i> <span>Loaded fries</span><i>✦</i> <span>Mac & pasta</span><i>✦</i> <span>Wraps</span><i>✦</i> <span>Sandwiches</span><i>✦</i> <span>Mocktails</span><i>✦</i> <span>Mojitos & iced teas</span><i>✦</i> <span>Coffee & bubble tea</span><i>✦</i> <span>Thick shakes</span><i>✦</i> <span>Sundaes</span><i>✦</i></div></div>
+  </section>
+  <!-- 3 ABOUT -->
+  <section id="about" class="right" data-k="2">
+    <div class="wrap">
+      <div class="col">
+        <span class="eyebrow reveal">About Stack Burg</span>
+        <h2 class="reveal d1">Stacked.<br><span class="o">Stamped.</span><br>Recognized.</h2>
+        <p class="lead reveal d2">Stack Burg is a bold, energetic food spot built around big flavours. Seriously stacked burgers lead the way, with pizza, sandwiches, wraps, loaded fries, fried momos, thick shakes, mojitos, mocktails, ice cream sundaes and desserts alongside. We keep things exciting and unapologetically fun, from the food itself to the way we talk to you.</p>
+        <div class="stats reveal d3">
+          <div><b>Big</b><span>Flavours, built to impress</span></div>
+          <div><b>Bold</b><span>A brand you can't miss</span></div>
+          <div><b>Fun</b><span>Good vibes on every visit</span></div>
+        </div>
+        <div class="unit reveal d4">A UNIT OF <strong>ICEBERG®</strong> <span>25+ years of trusted legacy in Kurnool, 10+ years serving Nandyal</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 INAUGURATION -->
+  <section id="inauguration" data-k="3">
+    <div class="wrap">
+      <div class="card reveal">
+        <span class="eyebrow">You're invited · Grand inauguration</span>
+        <div class="datebig">
+          <span class="d">29</span>
+          <div class="m"><b>November 2026</b><span>Sunday · 4:00 PM onwards</span></div>
+        </div>
+        <div class="grid2">
+          <div class="tile guest"><small>INAUGURATION BY</small><b>Sainaba AP</b></div>
+          <div class="tile"><small>THE MOMENT</small><b>Ribbon cutting at 4:00 PM</b></div>
+        </div>
+        <div class="venue">
+          <img src="/assets/brand/qr-location.png" alt="QR code for the Stack Burg location on Google Maps" width="112" height="112" loading="lazy">
+          <div class="t">
+            <small class="eyebrow" style="letter-spacing:.26em">Venue</small>
+            <address style="font-style:normal;font-size:16px;line-height:1.5">Padmavati Nagar Rd, Saleem Nagar,<br>Nandyala, Andhra Pradesh 518501</address>
+            <a class="pill solid" style="align-self:flex-start" href="https://maps.app.goo.gl/Gm994Yq3D2cfevZJ7" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+        <div>
+          <small class="eyebrow" style="letter-spacing:.26em">RSVP &amp; enquiries</small>
+          <div class="phones" style="margin-top:8px"><a href="tel:+918129528744">8129 528 744</a><a href="tel:+919063746260">9063 746 260</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 FINALE -->
+  <section id="finale" data-k="4">
+    <div class="wrap">
+      <div class="col">
+        <span class="eyebrow reveal">Stacked differently</span>
+        <h2 class="reveal d1" data-soon>See you on<br>the <span class="o">29th.</span></h2>
+        <h2 class="reveal d1" data-open hidden>Come<br><span class="o">hungry.</span></h2>
+        <p class="lead reveal d2" data-soon>Bring your family, bring your appetite. Stack Burg opens its doors on Sunday at 4:00 PM.</p>
+        <p class="lead reveal d2" data-open hidden>Bring your family, bring your appetite. We're open in Saleem Nagar, Nandyala.</p>
+        <div class="cta reveal d3" style="justify-content:center">
+          <a class="pill solid" href="/menu">View the menu</a>
+          <a class="pill ghost" href="https://maps.app.goo.gl/Gm994Yq3D2cfevZJ7" target="_blank" rel="noopener">Get directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="f-brand"><img src="/assets/brand/logo.webp" alt="Stack Burg" width="127" height="38" loading="lazy"><span>Stacked differently.</span></div>
+  <address class="f-col">Padmavati Nagar Rd, Saleem Nagar<br>Nandyala, Andhra Pradesh 518501</address>
+  <div class="f-col"><a href="tel:+919063746260">+91 90637 46260</a><a href="tel:+918129528744">+91 81295 28744</a><a href="mailto:info@stackburg.com">info@stackburg.com</a></div>
+  <nav class="f-col" aria-label="Footer"><a href="/menu">The menu</a><a href="https://maps.app.goo.gl/Gm994Yq3D2cfevZJ7" target="_blank" rel="noopener">Directions</a><a href="#hero">Back to top</a></nav>
+  <small class="f-legal">© 2026 Stack Burg · A unit of Iceberg®</small>
+</footer>
+
+<script>
+// countdown (independent of WebGL)
+(function(){
+  const target = Date.parse('2026-11-29T16:00:00+05:30');
+  const el = id => document.getElementById(id);
+  const pad = n => String(n).padStart(2,'0');
+  function tick(){
+    let s = Math.max(0, Math.floor((target - Date.now())/1000));
+    el('cd-d').textContent = pad(Math.floor(s/86400));
+    el('cd-h').textContent = pad(Math.floor(s%86400/3600));
+    el('cd-m').textContent = pad(Math.floor(s%3600/60));
+    el('cd-s').textContent = pad(s%60);
+  }
+  // after the launch moment the page switches from "launching soon" to "now open"
+  function setState(){
+    const open = Date.now() >= target;
+    document.querySelectorAll('[data-soon]').forEach(n => n.hidden = open);
+    document.querySelectorAll('[data-open]').forEach(n => n.hidden = !open);
+    document.title = open ? 'Stack Burg — Stacked Differently | Nandyal' : document.title;
+    return open;
+  }
+  let opened = setState();
+  tick();
+  const timer = setInterval(() => { tick(); if (!opened && Date.now() >= target) { opened = setState(); clearInterval(timer); } }, 1000);
+  // reveal on scroll
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), {threshold:.18});
+  document.querySelectorAll('.reveal').forEach(n => io.observe(n));
+  // header + rail
+  const hdr = document.getElementById('hdr');
+  const rail = [...document.querySelectorAll('.rail a')];
+  const secs = [...document.querySelectorAll('main section')];
+  addEventListener('scroll', () => {
+    hdr.classList.toggle('scrolled', scrollY > 40);
+    const mid = scrollY + innerHeight/2;
+    let idx = 0; secs.forEach((s,i) => { if (s.offsetTop <= mid) idx = i; });
+    rail.forEach((a,i) => a.classList.toggle('on', i === idx));
+  }, {passive:true});
+  // loader fallback if WebGL never reports
+  window.__hideLoader = () => document.getElementById('loader').classList.add('done');
+  setTimeout(window.__hideLoader, 6000);
+})();
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+
+const lbar = document.getElementById('lbar');
+lbar.style.width = '40%';
+const canvas = document.getElementById('gl');
+const isMobile = matchMedia('(max-width: 900px)').matches;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+} catch (e) { window.__hideLoader(); throw e; }
+renderer.setPixelRatio(Math.min(devicePixelRatio, isMobile ? 1.5 : 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 0.95;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+const scene = new THREE.Scene();
+const pmrem = new THREE.PMREMGenerator(renderer);
+// studio environment: dark room, big warm softbox top-left, orange strip behind, dim fill
+const studio = new THREE.Scene();
+studio.add(new THREE.Mesh(new THREE.BoxGeometry(30, 20, 30), new THREE.MeshBasicMaterial({ color: '#1a0d08', side: THREE.BackSide })));
+function softbox(w, h, col, k, pos, look) { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(col).multiplyScalar(k), side: THREE.DoubleSide })); m.position.set(...pos); m.lookAt(...look); studio.add(m); }
+softbox(10, 7, '#fff1de', 3.5, [-7, 8, 6], [0, 0, 0]);
+softbox(2.5, 14, '#ff6a2a', 5, [6, 2, -9], [0, 0, 0]);
+softbox(14, 4, '#ffd9b0', 1.2, [8, 1, 8], [0, 0, 0]);
+softbox(16, 16, '#3a1a0c', 1, [0, -9, 0], [0, 0, 0]);
+scene.environment = pmrem.fromScene(studio, 0.02).texture;
+scene.environmentIntensity = 0.9;
+
+const camera = new THREE.PerspectiveCamera(26, innerWidth / innerHeight, 0.1, 100);
+camera.position.set(0, 1.4, 16);
+
+// ---------- lights ----------
+scene.add(new THREE.HemisphereLight(0xffe2bf, 0x3a1a0c, 0.5));
+const key = new THREE.DirectionalLight(0xfff0dc, 2.4);
+key.position.set(4, 7, 6); key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048); key.shadow.camera.near = 1; key.shadow.camera.far = 30;
+Object.assign(key.shadow.camera, { left: -5, right: 5, top: 6, bottom: -6 });
+key.shadow.bias = -0.0005; key.shadow.radius = 6;
+scene.add(key);
+const rim = new THREE.DirectionalLight(0xff6a2a, 2.4); rim.position.set(-5, 3, -6); scene.add(rim);
+const rim2 = new THREE.DirectionalLight(0xffb347, 2.2); rim2.position.set(6, -1, -4); scene.add(rim2);
+const under = new THREE.PointLight(0xff8a4a, .6, 12, 2); under.position.set(0, -3, 2); scene.add(under);
+
+// ---------- helpers ----------
+function lathe(profile, seg = 96) {
+  const g = new THREE.LatheGeometry(profile.map(p => new THREE.Vector2(p[0], p[1])), seg);
+  g.computeVertexNormals(); return g;
+}
+function noise3(x, y, z) { // cheap value-ish noise
+  return Math.sin(x * 3.1 + y * 1.7) * Math.cos(z * 2.9 - x * 1.3) * 0.5 + Math.sin(x * 7.3 + z * 5.1 + y * 2.2) * 0.25;
+}
+function displace(g, amt, freq = 1) {
+  const p = g.attributes.position, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {
+    v.fromBufferAttribute(p, i);
+    const n = noise3(v.x * freq, v.y * freq, v.z * freq);
+    const r = Math.hypot(v.x, v.z) || 1;
+    v.x += (v.x / r) * n * amt; v.z += (v.z / r) * n * amt; v.y += n * amt * 0.6;
+    p.setXYZ(i, v.x, v.y, v.z);
+  }
+  g.computeVertexNormals(); return g;
+}
+function canvasTex(draw, size = 512) {
+  const c = document.createElement('canvas'); c.width = c.height = size;
+  draw(c.getContext('2d'), size);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; return t;
+}
+// ---------- organic noise ----------
+function hash(x, y, z) { let h = Math.sin(x * 127.1 + y * 311.7 + z * 74.7) * 43758.5453; return h - Math.floor(h); }
+function vnoise(x, y, z) {
+  const xi = Math.floor(x), yi = Math.floor(y), zi = Math.floor(z);
+  const xf = x - xi, yf = y - yi, zf = z - zi;
+  const u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf), w = zf * zf * (3 - 2 * zf);
+  const l = (a, b, t) => a + (b - a) * t;
+  const c = (dx, dy, dz) => hash(xi + dx, yi + dy, zi + dz);
+  return l(l(l(c(0,0,0), c(1,0,0), u), l(c(0,1,0), c(1,1,0), u), v), l(l(c(0,0,1), c(1,0,1), u), l(c(0,1,1), c(1,1,1), u), v), w) * 2 - 1;
+}
+function fbm(x, y, z, o = 4) { let a = 0, f = 1, s = .5; for (let i = 0; i < o; i++) { a += vnoise(x * f, y * f, z * f) * s; f *= 2.03; s *= .5; } return a; }
+function organic(g, amt, freq, yAmt = .5, mask) {
+  const p = g.attributes.position, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {
+    v.fromBufferAttribute(p, i);
+    const m = mask ? mask(v) : 1;
+    const n = fbm(v.x * freq + 11, v.y * freq + 3, v.z * freq + 7) * amt * m;
+    const r = Math.hypot(v.x, v.z) || 1;
+    v.x += (v.x / r) * n; v.z += (v.z / r) * n; v.y += n * yAmt;
+    p.setXYZ(i, v.x, v.y, v.z);
+  }
+  g.computeVertexNormals(); return g;
+}
+// height canvas -> tangent-space normal map
+function normalFrom(drawHeight, size = 512, strength = 2) {
+  const c = document.createElement('canvas'); c.width = c.height = size;
+  const x = c.getContext('2d'); drawHeight(x, size);
+  const src = x.getImageData(0, 0, size, size).data, out = x.createImageData(size, size), d = out.data;
+  const H = (i, j) => src[(((j + size) % size) * size + ((i + size) % size)) * 4] / 255;
+  for (let j = 0; j < size; j++) for (let i = 0; i < size; i++) {
+    const dx = (H(i + 1, j) - H(i - 1, j)) * strength, dy = (H(i, j + 1) - H(i, j - 1)) * strength;
+    const l = Math.hypot(dx, dy, 1), k = (j * size + i) * 4;
+    d[k] = (-dx / l * .5 + .5) * 255; d[k + 1] = (dy / l * .5 + .5) * 255; d[k + 2] = (1 / l * .5 + .5) * 255; d[k + 3] = 255;
+  }
+  x.putImageData(out, 0, 0);
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; return t;
+}
+function speckle(x, s, n, rmax, col) { for (let i = 0; i < n; i++) { x.fillStyle = col(); x.beginPath(); x.arc(Math.random() * s, Math.random() * s, Math.random() * rmax + .3, 0, 7); x.fill(); } }
+function blobs(x, s, n, rmin, rmax, col) {
+  for (let i = 0; i < n; i++) {
+    const cx = Math.random() * s, cy = Math.random() * s, r = rmin + Math.random() * (rmax - rmin);
+    const g = x.createRadialGradient(cx, cy, 0, cx, cy, r); const c = col(); g.addColorStop(0, c); g.addColorStop(1, c.replace(/[\d.]+\)$/, '0)'));
+    x.fillStyle = g; x.fillRect(cx - r, cy - r, r * 2, r * 2);
+  }
+}
+
+// ---------- textures ----------
+// lathe UVs: u wraps around, v runs from the base (0) to the crown (1). Canvas top = v 1.
+const bunTex = canvasTex((x, s) => {
+  const g = x.createLinearGradient(0, 0, 0, s);
+  g.addColorStop(0, '#7a3608'); g.addColorStop(.2, '#9c4a0e'); g.addColorStop(.45, '#c06a1c'); g.addColorStop(.7, '#d98c33'); g.addColorStop(.88, '#e9b061'); g.addColorStop(1, '#f3d18f');
+  x.fillStyle = g; x.fillRect(0, 0, s, s);
+  blobs(x, s, 140, 8, 40, () => `rgba(${100 + Math.random() * 40},${38 + Math.random() * 20},8,${.08 + Math.random() * .14})`);
+  blobs(x, s, 80, 6, 28, () => `rgba(255,${200 + Math.random() * 40},150,${.05 + Math.random() * .08})`);
+  speckle(x, s, 3500, 1.2, () => `rgba(70,25,5,${Math.random() * .18})`);
+}, 1024);
+const bunNrm = normalFrom((x, s) => {
+  x.fillStyle = '#808080'; x.fillRect(0, 0, s, s);
+  blobs(x, s, 500, 3, 14, () => `rgba(${Math.random() < .5 ? '255,255,255' : '0,0,0'},${.05 + Math.random() * .1})`);
+  speckle(x, s, 9000, .9, () => Math.random() < .5 ? 'rgba(255,255,255,.25)' : 'rgba(0,0,0,.25)');
+}, 512, 1.6);
+const bunRough = canvasTex((x, s) => { x.fillStyle = '#d0d0d0'; x.fillRect(0, 0, s, s); blobs(x, s, 120, 10, 50, () => `rgba(90,90,90,${.2 + Math.random() * .3})`); }, 256);
+bunRough.colorSpace = THREE.NoColorSpace;
+// crumb face (cut side of the bun)
+const crumbTex = canvasTex((x, s) => {
+  const g = x.createRadialGradient(s / 2, s / 2, s * .3, s / 2, s / 2, s * .5);
+  g.addColorStop(0, '#f2d6a2'); g.addColorStop(.85, '#e3b06a'); g.addColorStop(1, '#a8571a');
+  x.fillStyle = g; x.fillRect(0, 0, s, s);
+  speckle(x, s, 2600, 2.2, () => `rgba(${150 + Math.random() * 40},${100 + Math.random() * 30},50,${.15 + Math.random() * .25})`);
+  speckle(x, s, 1500, 1.4, () => `rgba(255,245,220,${.2 + Math.random() * .3})`);
+}, 512);
+const crumbNrm = normalFrom((x, s) => { x.fillStyle = '#909090'; x.fillRect(0, 0, s, s); speckle(x, s, 5000, 2.5, () => `rgba(0,0,0,${.2 + Math.random() * .4})`); }, 512, 2.2);
+// patty: seared crust, darker char, glossy juices
+const pattyTex = canvasTex((x, s) => {
+  x.fillStyle = '#5e2e15'; x.fillRect(0, 0, s, s);
+  blobs(x, s, 260, 6, 30, () => Math.random() < .55 ? `rgba(25,9,3,${.25 + Math.random() * .4})` : `rgba(${120 + Math.random() * 40},${55 + Math.random() * 20},22,${.2 + Math.random() * .3})`);
+  speckle(x, s, 16000, 1.8, () => Math.random() < .6 ? `rgba(18,6,2,${Math.random() * .6})` : `rgba(150,75,35,${Math.random() * .4})`);
+}, 1024);
+const pattyNrm = normalFrom((x, s) => {
+  x.fillStyle = '#808080'; x.fillRect(0, 0, s, s);
+  blobs(x, s, 700, 3, 12, () => `rgba(${Math.random() < .5 ? '255,255,255' : '0,0,0'},${.25 + Math.random() * .3})`);
+  speckle(x, s, 14000, 1.5, () => Math.random() < .5 ? 'rgba(255,255,255,.5)' : 'rgba(0,0,0,.5)');
+}, 512, 4.5);
+const pattyRough = canvasTex((x, s) => { x.fillStyle = '#e6e6e6'; x.fillRect(0, 0, s, s); blobs(x, s, 90, 2, 9, () => `rgba(60,60,60,${.4 + Math.random() * .4})`); }, 256);
+pattyRough.colorSpace = THREE.NoColorSpace;
+// lettuce: radiating veins, paler centre
+const lettuceTex = canvasTex((x, s) => {
+  const g = x.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+  g.addColorStop(0, '#c2e05a'); g.addColorStop(.45, '#6fb021'); g.addColorStop(.8, '#3a8a10'); g.addColorStop(1, '#2a700a');
+  x.fillStyle = g; x.fillRect(0, 0, s, s);
+  x.lineCap = 'round';
+  for (let i = 0; i < 90; i++) {
+    const a = Math.random() * Math.PI * 2; x.strokeStyle = `rgba(225,245,170,${.08 + Math.random() * .12})`; x.lineWidth = .8 + Math.random() * 2.2;
+    x.beginPath(); x.moveTo(s / 2, s / 2); let px = s / 2, py = s / 2;
+    for (let k = 1; k <= 8; k++) { const rr = k / 8 * s * .5, aa = a + Math.sin(k + i) * .08; px = s / 2 + Math.cos(aa) * rr; py = s / 2 + Math.sin(aa) * rr; x.lineTo(px, py); }
+    x.stroke();
+  }
+  blobs(x, s, 60, 10, 40, () => `rgba(40,110,20,${.1 + Math.random() * .15})`);
+}, 1024);
+const lettuceNrm = normalFrom((x, s) => {
+  x.fillStyle = '#808080'; x.fillRect(0, 0, s, s);
+  blobs(x, s, 900, 3, 10, () => `rgba(${Math.random() < .5 ? '255,255,255' : '0,0,0'},${.15 + Math.random() * .2})`);
+}, 512, 2.5);
+// tomato cut face: flesh, seed chambers, skin rim
+const tomatoFace = canvasTex((x, s) => {
+  const c = s / 2;
+  x.fillStyle = '#b81c0e'; x.fillRect(0, 0, s, s);
+  x.fillStyle = '#e2381f'; x.beginPath(); x.arc(c, c, s * .47, 0, 7); x.fill();
+  for (let k = 0; k < 5; k++) {
+    const a = k / 5 * Math.PI * 2 + .3, cx = c + Math.cos(a) * s * .25, cy = c + Math.sin(a) * s * .25;
+    const g = x.createRadialGradient(cx, cy, 0, cx, cy, s * .14); g.addColorStop(0, 'rgba(255,140,90,.95)'); g.addColorStop(.7, 'rgba(250,95,55,.8)'); g.addColorStop(1, 'rgba(240,70,40,0)');
+    x.fillStyle = g; x.beginPath(); x.ellipse(cx, cy, s * .14, s * .1, a, 0, 7); x.fill();
+    for (let n = 0; n < 7; n++) { x.fillStyle = 'rgba(255,225,150,.9)'; x.beginPath(); x.ellipse(cx + (Math.random() - .5) * s * .12, cy + (Math.random() - .5) * s * .08, 4, 2.5, Math.random() * 3, 0, 7); x.fill(); }
+  }
+  x.strokeStyle = 'rgba(255,170,130,.6)'; x.lineWidth = 6; x.beginPath(); x.arc(c, c, s * .1, 0, 7); x.stroke();
+}, 512);
+
+// ---------- materials ----------
+const M = {
+  bun: new THREE.MeshPhysicalMaterial({ map: bunTex, normalMap: bunNrm, normalScale: new THREE.Vector2(1.1, 1.1), roughnessMap: bunRough, roughness: .85, specularIntensity: .45, clearcoat: .12, clearcoatRoughness: .55, sheen: .25, sheenRoughness: .85, sheenColor: new THREE.Color('#d9965a') }),
+  crumb: new THREE.MeshStandardMaterial({ map: crumbTex, normalMap: crumbNrm, normalScale: new THREE.Vector2(1.2, 1.2), roughness: 1 }),
+  sesame: new THREE.MeshPhysicalMaterial({ color: '#f1dfb8', roughness: .62, sheen: .3, sheenColor: new THREE.Color('#fff4dc'), specularIntensity: .5 }),
+  patty: new THREE.MeshStandardMaterial({ map: pattyTex, normalMap: pattyNrm, normalScale: new THREE.Vector2(.9, .9), roughnessMap: pattyRough, roughness: 1 }),
+  cheese: new THREE.MeshPhysicalMaterial({ color: '#ff9c00', roughness: .4, clearcoat: .22, clearcoatRoughness: .35, side: THREE.DoubleSide, sheen: .4, sheenColor: new THREE.Color('#ffd36b'), emissive: '#7a3400', emissiveIntensity: .3 }),
+  lettuce: new THREE.MeshPhysicalMaterial({ map: lettuceTex, normalMap: lettuceNrm, normalScale: new THREE.Vector2(1.3, 1.3), roughness: .58, specularIntensity: .6, side: THREE.DoubleSide, sheen: .15, sheenColor: new THREE.Color('#cfe99a'), emissive: '#0f2a05', emissiveIntensity: .25 }),
+  tomato: new THREE.MeshPhysicalMaterial({ color: '#d0200a', roughness: .25, clearcoat: .6, clearcoatRoughness: .15 }),
+  tomatoIn: new THREE.MeshPhysicalMaterial({ map: tomatoFace, roughness: .3, clearcoat: .5, clearcoatRoughness: .2 }),
+  sauce: new THREE.MeshPhysicalMaterial({ color: '#c9541c', roughness: .3, clearcoat: .5, clearcoatRoughness: .2 }),
+  onion: new THREE.MeshPhysicalMaterial({ color: '#f3e3f0', roughness: .3 }),
+};
+
+// ---------- burger parts ----------
+const R = 1.55;
+function bottomBun() {
+  const g = new THREE.Group(), h = .55;
+  const prof = [[0, 0], [R * .78, 0], [R * .93, .03], [R * .99, .12], [R * 1.015, .26], [R * 1.005, .4], [R * .975, .5], [R * .95, h], [0, h]];
+  const geo = organic(lathe(prof, 128), .035, 1.6, .4);
+  const bm = M.bun.clone(); bm.color = new THREE.Color('#e0b88c');
+  const m = new THREE.Mesh(geo, bm); m.castShadow = m.receiveShadow = true;
+  const top = new THREE.Mesh(organic(new THREE.CircleGeometry(R * .95, 96, 0), .02, 3, 1), M.crumb); top.rotation.x = -Math.PI / 2; top.position.y = h + .002;
+  g.add(m, top); g.userData.h = h; return g;
+}
+function patty(seed = 0) {
+  const h = .5, r = R * 1.1;
+  const prof = [[0, 0], [r * .8, 0], [r * .94, .04], [r * .99, .13], [r * 1.0, .26], [r * .98, .38], [r * .92, .46], [r * .8, h], [0, h]];
+  const geo = lathe(prof, 160);
+  organic(geo, .11, 1.3 + seed, .35, v => Math.min(1, Math.hypot(v.x, v.z) / r)); // lumpy, irregular edge
+  organic(geo, .025, 6, .8);                                                     // fine crust
+  const m = new THREE.Mesh(geo, M.patty); m.castShadow = m.receiveShadow = true; m.rotation.y = seed * 2;
+  const g = new THREE.Group(); g.add(m); g.userData.h = h; return g;
+}
+function cheese(seed = 0) {
+  const s = 3.05, geo = new THREE.PlaneGeometry(s, s, 90, 90); geo.rotateX(-Math.PI / 2);
+  const p = geo.attributes.position;
+  for (let i = 0; i < p.count; i++) {
+    let x = p.getX(i), z = p.getZ(i);
+    const d = Math.hypot(x, z), over = Math.max(0, d - R * .92);
+    // melt: sag hard past the patty edge, with uneven drips
+    const drip = 1 + Math.max(0, fbm(x * 1.3 + seed, 0, z * 1.3)) * 1.1;
+    let y = Math.max(-.42, -Math.pow(over, 1.3) * 1.5 * drip);
+    y += fbm(x * 2 + seed, 1, z * 2) * .025;
+    // pull corners in slightly so the drape hugs the patty
+    const pull = 1 - Math.min(.12, over * .25);
+    p.setXYZ(i, x * pull, y, z * pull);
+  }
+  geo.computeVertexNormals();
+  const m = new THREE.Mesh(geo, M.cheese); m.rotation.y = Math.PI / 4 + seed * .5; m.position.y = .035; m.castShadow = m.receiveShadow = true;
+  const g = new THREE.Group(); g.add(m); g.userData.h = .06; return g;
+}
+function lettuce() {
+  const g2 = new THREE.RingGeometry(0.01, R * 1.3, 300, 24); g2.rotateX(-Math.PI / 2);
+  const p = g2.attributes.position, uv = g2.attributes.uv;
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i), z = p.getZ(i), d = Math.hypot(x, z), a = Math.atan2(z, x);
+    const e = Math.max(0, (d - R * .7) / (R * .6));
+    const ruffle = fbm(Math.cos(a) * 4, Math.sin(a) * 4, d * 3) * .3 + Math.sin(a * 23 + fbm(a, d, 0) * 4) * .07;
+    const y = ruffle * e - e * e * .42 + fbm(x * 1.5, 0, z * 1.5) * .06;
+    const rr = d * (1 + fbm(Math.cos(a) * 3, Math.sin(a) * 3, 2) * .12 * e);
+    p.setXYZ(i, Math.cos(a) * rr, y, Math.sin(a) * rr);
+  }
+  g2.computeVertexNormals();
+  const m = new THREE.Mesh(g2, M.lettuce); m.castShadow = m.receiveShadow = true; m.position.y = .06;
+  const g = new THREE.Group(); g.add(m); g.userData.h = .1; return g;
+}
+function tomatoes() {
+  const g = new THREE.Group();
+  [[-.6, -.34], [.64, -.28], [.02, .64]].forEach(([x, z], i) => {
+    const geo = new THREE.CylinderGeometry(.8, .8, .13, 64, 1); organic(geo, .03, 2 + i, .1);
+    const t = new THREE.Mesh(geo, [M.tomato, M.tomatoIn, M.tomatoIn]);
+    t.position.set(x, .07 + i * .012, z); t.rotation.set((Math.random() - .5) * .06, i * 1.7, (Math.random() - .5) * .06); t.castShadow = t.receiveShadow = true; g.add(t);
+  });
+  g.userData.h = .17; return g;
+}
+function onions() {
+  const g = new THREE.Group();
+  for (let i = 0; i < 4; i++) {
+    const t = new THREE.Mesh(new THREE.TorusGeometry(.42 + i * .07, .028, 8, 48), M.onion);
+    t.rotation.x = Math.PI / 2 + (Math.random() - .5) * .2; t.position.set((Math.random() - .5) * 1.2, .03, (Math.random() - .5) * 1.2); g.add(t);
+  }
+  g.userData.h = .05; return g;
+}
+function sauce() {
+  // glossy sauce pooled on the bun with a few drips over the edge
+  const g = new THREE.Group();
+  const disc = new THREE.Mesh(organic(new THREE.CylinderGeometry(R * .82, R * .86, .05, 96), .08, 2.5, .2), M.sauce); disc.position.y = .025; g.add(disc);
+  for (let i = 0; i < 0; i++) {
+    const a = i / 6 * Math.PI * 2 + Math.random() * .4, len = .18 + Math.random() * .22;
+    const d = new THREE.Mesh(new THREE.CapsuleGeometry(.045, len, 6, 12), M.sauce);
+    d.position.set(Math.cos(a) * R * .9, -len / 2 + .02, Math.sin(a) * R * .9); g.add(d);
+  }
+  g.userData.h = .05; return g;
+}
+function topBun() {
+  const g = new THREE.Group(), H = 1.3;
+  const prof = [[0, 0], [R * .9, 0], [R * 1.0, .05]];
+  for (let i = 0; i <= 28; i++) { const t = i / 28, a = t * Math.PI / 2; prof.push([R * 1.05 * Math.cos(a), .1 + (H - .1) * Math.pow(Math.sin(a), .85) * (1 - .05 * Math.cos(a * 2))]); }
+  prof.push([0, H]);
+  const geo = organic(lathe(prof, 160), .05, 1.2, .5);
+  const m = new THREE.Mesh(geo, M.bun); m.castShadow = m.receiveShadow = true; g.add(m);
+  const under = new THREE.Mesh(new THREE.CircleGeometry(R * .97, 96), M.crumb); under.rotation.x = Math.PI / 2; under.position.y = .001; g.add(under);
+  // sesame seeds stuck to the real (displaced) surface: raycast down onto the dome
+  const seedGeo = new THREE.SphereGeometry(.05, 12, 8); seedGeo.scale(.62, .32, 1.15);
+  const count = isMobile ? 90 : 150;
+  const seeds = new THREE.InstancedMesh(seedGeo, M.sesame, count);
+  const ray = new THREE.Raycaster(), dummy = new THREE.Object3D(), up = new THREE.Vector3(0, 1, 0), col = new THREE.Color();
+  m.updateMatrixWorld();
+  let placed = 0;
+  for (let i = 0; i < count * 3 && placed < count; i++) {
+    const rr = Math.sqrt(Math.random()) * R * .9, a = Math.random() * Math.PI * 2;
+    ray.set(new THREE.Vector3(Math.cos(a) * rr, 5, Math.sin(a) * rr), new THREE.Vector3(0, -1, 0));
+    const hit = ray.intersectObject(m, false)[0]; if (!hit) continue;
+    const n = hit.face.normal.clone();
+    dummy.position.copy(hit.point).addScaledVector(n, .008);
+    dummy.quaternion.setFromUnitVectors(up, n); dummy.rotateY(Math.random() * Math.PI);
+    const sc = .75 + Math.random() * .5; dummy.scale.setScalar(sc);
+    dummy.updateMatrix(); seeds.setMatrixAt(placed, dummy.matrix);
+    seeds.setColorAt(placed, col.setHSL(.11, .55 + Math.random() * .2, .78 + Math.random() * .14));
+    placed++;
+  }
+  seeds.count = placed; seeds.castShadow = true; g.add(seeds);
+  g.userData.h = H; return g;
+}
+
+const burger = new THREE.Group(); scene.add(burger);
+const stackOrder = [bottomBun(), sauce(), patty(0), cheese(0), patty(1), cheese(1.3), tomatoes(), lettuce(), topBun()];
+let y = 0;
+const layers = stackOrder.map((g, i) => {
+  const L = { g, base: y, i, spin: (Math.random() - .5) * .6, tilt: (Math.random() - .5) * .35, phase: Math.random() * 6.28 };
+  y += g.userData.h * .92; burger.add(g); return L;
+});
+const totalH = y;
+layers.forEach(L => L.base -= totalH / 2);
+const N = layers.length;
+
+// contact shadow
+const shadowTex = canvasTex((x, s) => {
+  const g = x.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+  g.addColorStop(0, 'rgba(0,0,0,.75)'); g.addColorStop(.5, 'rgba(0,0,0,.3)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+  x.fillStyle = g; x.fillRect(0, 0, s, s);
+}, 256);
+const shadow = new THREE.Mesh(new THREE.PlaneGeometry(5.5, 5.5), new THREE.MeshBasicMaterial({ map: shadowTex, transparent: true, depthWrite: false }));
+shadow.rotation.x = -Math.PI / 2; scene.add(shadow);
+
+// glow ring under burger
+const ringTex = canvasTex((x, s) => {
+  const g = x.createRadialGradient(s / 2, s / 2, s * .28, s / 2, s / 2, s / 2);
+  g.addColorStop(0, 'rgba(241,90,36,0)'); g.addColorStop(.55, 'rgba(241,90,36,.55)'); g.addColorStop(.62, 'rgba(255,190,110,.9)'); g.addColorStop(.7, 'rgba(241,90,36,.35)'); g.addColorStop(1, 'rgba(241,90,36,0)');
+  x.fillStyle = g; x.fillRect(0, 0, s, s);
+}, 512);
+const ring = new THREE.Mesh(new THREE.PlaneGeometry(7, 7), new THREE.MeshBasicMaterial({ map: ringTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 }));
+ring.rotation.x = -Math.PI / 2; scene.add(ring);
+
+// embers
+const EC = isMobile ? 260 : 520;
+const eGeo = new THREE.BufferGeometry();
+const ePos = new Float32Array(EC * 3), eSeed = new Float32Array(EC);
+for (let i = 0; i < EC; i++) { ePos[i * 3] = (Math.random() - .5) * 22; ePos[i * 3 + 1] = (Math.random() - .5) * 14; ePos[i * 3 + 2] = (Math.random() - .5) * 10 - 2; eSeed[i] = Math.random(); }
+eGeo.setAttribute('position', new THREE.BufferAttribute(ePos, 3));
+eGeo.setAttribute('seed', new THREE.BufferAttribute(eSeed, 1));
+const eMat = new THREE.ShaderMaterial({
+  transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+  uniforms: { uTime: { value: 0 }, uPR: { value: renderer.getPixelRatio() } },
+  vertexShader: `attribute float seed; uniform float uTime; uniform float uPR; varying float vA; varying float vS;
+    void main(){ vec3 p = position; float t = uTime*(0.25+seed*0.35);
+      p.y = mod(p.y + t + 7.0, 14.0) - 7.0; p.x += sin(t*1.3+seed*20.0)*0.4;
+      vec4 mv = modelViewMatrix*vec4(p,1.0); gl_Position = projectionMatrix*mv;
+      vS = seed; vA = smoothstep(-7.0,-4.0,p.y)*(1.0-smoothstep(4.0,7.0,p.y))*(0.35+0.65*abs(sin(uTime*2.0+seed*40.0)));
+      gl_PointSize = (2.0+seed*5.0)*uPR*(10.0/-mv.z); }`,
+  fragmentShader: `varying float vA; varying float vS; void main(){ float d = length(gl_PointCoord-0.5); if(d>0.5) discard;
+      vec3 c = mix(vec3(1.0,0.42,0.12), vec3(1.0,0.85,0.5), vS); gl_FragColor = vec4(c, (1.0-d*2.0)*vA*0.8); }`
+});
+scene.add(new THREE.Points(eGeo, eMat));
+
+// ---------- scroll choreography ----------
+// per-section targets: explode (0 stacked → 1 apart), x, y, scale, rotX tilt, spin speed, ring glow
+const K = [
+  { ex: 0.0, x: 2.6, y: -.35, s: 1.12, tilt: .3, spin: .25, ring: .5 },
+  { ex: 1.0, x: 1.7, y: -.15, s: .74, tilt: .16, spin: .12, ring: .2 },
+  { ex: .12, x: 3.7, y: .1, s: .95, tilt: .3, spin: .5, ring: .4 },
+  { ex: 0.0, x: -3.1, y: -.3, s: 1.0, tilt: .30, spin: .45, ring: .6 },
+  { ex: 0.0, x: 3.3, y: -.2, s: .95, tilt: .5, spin: .3, ring: .5 },
+  { ex: 0.0, x: 0, y: 2.35, s: .74, tilt: .32, spin: .6, ring: 1 },
+];
+const KM = [ // mobile: burger sits in upper half, text below
+  { ex: 0, x: 0, y: 3.0, s: .55, tilt: .3, spin: .25, ring: .5 },
+  { ex: 1, x: -1.1, y: 2.0, s: .5, tilt: .16, spin: .12, ring: .2 },
+  { ex: 0, x: 1.4, y: 4.4, s: .001, tilt: .3, spin: .5, ring: 0 },
+  { ex: 0, x: 0, y: 3.35, s: .58, tilt: .3, spin: .45, ring: .6 },
+  { ex: 0, x: 0, y: 3.2, s: .6, tilt: .5, spin: .3, ring: .5 },
+  { ex: 0, x: 0, y: 3.4, s: .55, tilt: .32, spin: .6, ring: 1 },
+];
+const sections = [...document.querySelectorAll('main section')];
+function sectionProgress() {
+  const mid = scrollY + innerHeight * .5;
+  for (let i = 0; i < sections.length; i++) {
+    const s = sections[i], top = s.offsetTop, h = s.offsetHeight;
+    if (mid < top + h || i === sections.length - 1) {
+      const local = Math.min(1, Math.max(0, (mid - top) / h));
+      return { i, f: local };
+    }
+  }
+  return { i: 0, f: 0 };
+}
+const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+function targetState() {
+  const keys = isMobile ? KM : K;
+  const { i, f } = sectionProgress();
+  // blend into next section across the lower half of each section
+  const a = keys[i], b = keys[Math.min(i + 1, keys.length - 1)];
+  const t = ease(Math.max(0, (f - .5) / .5));
+  const out = {}; for (const k in a) out[k] = a[k] + (b[k] - a[k]) * t;
+  // in the layers section, stack progressively as you scroll through it
+  if (i === 1) out.ex = f < .5 ? 1 : 1 - ease((f - .5) / .5) * .9;
+  return out;
+}
+
+// ---------- intro + pointer ----------
+let intro = reduce ? 1 : 0;
+const pointer = { x: 0, y: 0, sx: 0, sy: 0 };
+addEventListener('pointermove', e => { pointer.x = e.clientX / innerWidth * 2 - 1; pointer.y = e.clientY / innerHeight * 2 - 1; }, { passive: true });
+
+const cur = { ...targetState() };
+let rotY = 0;
+const giant = document.getElementById('giant');
+const LABELS = ['Toasted bottom bun', 'House sauce', 'Seared patty', 'Cheddar melt', 'Second patty', 'Double the cheese', 'Ripe tomato', 'Crisp lettuce', 'Sesame top bun'];
+const labelBox = document.getElementById('labels');
+const labelEls = LABELS.map((t, i) => { const d = document.createElement('div'); d.className = 'lab' + (i % 2 && !isMobile ? ' l' : ''); d.innerHTML = '<b></b><i></i><span></span>'; d.querySelector('span').textContent = t; labelBox.appendChild(d); return d; });
+const _c = new THREE.Vector3(), _e = new THREE.Vector3(), _right = new THREE.Vector3();
+const clock = new THREE.Clock();
+
+function frame() {
+  const dt = Math.min(clock.getDelta(), .05), time = clock.elapsedTime;
+  const tgt = targetState();
+  const k = 1 - Math.pow(.0015, dt);
+  for (const key in tgt) cur[key] += (tgt[key] - cur[key]) * k;
+  pointer.sx += (pointer.x - pointer.sx) * k; pointer.sy += (pointer.y - pointer.sy) * k;
+  intro = Math.min(1, intro + dt / 2.4);
+
+  rotY += dt * cur.spin * (reduce ? 0 : 1);
+  burger.position.set(cur.x, cur.y + Math.sin(time * .9) * .08, 0);
+  burger.scale.setScalar(cur.s);
+  burger.rotation.set(cur.tilt + pointer.sy * .12, rotY + pointer.sx * .35, pointer.sx * -.04);
+
+  // layer separation + intro drop
+  const gap = .58 * cur.ex;
+  layers.forEach((L, idx) => {
+    const centered = idx - (N - 1) / 2;
+    const li = Math.min(1, Math.max(0, (intro * (N + 4) - idx) / 4)); // staggered drop-in from below to top
+    const e = 1 - Math.pow(1 - li, 3);
+    const dropY = (1 - e) * 9;
+    L.g.position.y = L.base + centered * gap + dropY;
+    L.g.rotation.y = L.spin * cur.ex * 2 + Math.sin(time * .6 + L.phase) * .15 * cur.ex;
+    L.g.rotation.x = L.tilt * cur.ex + Math.sin(time * .8 + L.phase) * .05 * cur.ex;
+    L.g.rotation.z = Math.cos(time * .7 + L.phase) * .05 * cur.ex;
+    L.g.visible = li > 0;
+  });
+
+  const bottomY = burger.position.y + (layers[0].base - (N - 1) / 2 * gap) * cur.s;
+  shadow.position.set(cur.x, bottomY - .06, 0);
+  shadow.scale.setScalar(cur.s * (1 + cur.ex * .5));
+  shadow.material.opacity = .9 - cur.ex * .5;
+  ring.position.set(cur.x, bottomY - .04, 0);
+  ring.scale.setScalar(cur.s);
+  ring.material.opacity = cur.ring * (.75 + .25 * Math.sin(time * 2));
+  under.position.set(cur.x, bottomY - 1.2, 1.5);
+
+  camera.position.x = pointer.sx * .4; camera.position.y = 1.4 - pointer.sy * .3;
+  camera.lookAt(0, .2, 0);
+  eMat.uniforms.uTime.value = time;
+
+  // giant type parallax
+  giant.style.transform = `translate3d(${-pointer.sx * 18}px, ${-scrollY * .08}px, 0)`;
+  giant.style.opacity = String(Math.max(0, 1 - scrollY / (innerHeight * 2.2)));
+
+  // labels follow each layer while the stack is pulled apart
+  const show = Math.max(0, (cur.ex - .6) / .4);
+  camera.updateMatrixWorld(); _right.setFromMatrixColumn(camera.matrixWorld, 0);
+  layers.forEach((L, i) => {
+    const el = labelEls[i]; if (!el) return;
+    if (show < .02) { el.style.opacity = '0'; return; }
+    const side = isMobile ? 1 : (i % 2 ? -1 : 1);
+    L.g.getWorldPosition(_c); _c.y += (L.g.userData.h * .5) * cur.s;
+    _e.copy(_c).addScaledVector(_right, side * R * 1.08 * cur.s);
+    _c.project(camera); _e.project(camera);
+    const ex = (_e.x * .5 + .5) * innerWidth, ey = (-_e.y * .5 + .5) * innerHeight;
+    const line = isMobile ? 18 : 44;
+    el.querySelector('i').style.width = line + 'px';
+    const w = el.offsetWidth;
+    const lx = side > 0 ? ex - 3 : ex - w + 3;
+    el.style.transform = `translate3d(${lx}px, ${ey - el.offsetHeight / 2}px, 0)`;
+    el.style.opacity = String(show);
+  });
+
+  renderer.render(scene, camera);
+  requestAnimationFrame(frame);
+}
+function resize() {
+  renderer.setSize(innerWidth, innerHeight);
+  camera.aspect = innerWidth / innerHeight;
+  camera.fov = innerWidth / innerHeight < .8 ? 34 : 26;
+  camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize); resize();
+lbar.style.width = '100%';
+renderer.compile(scene, camera);
+requestAnimationFrame(() => { setTimeout(window.__hideLoader, 350); frame(); });
+</script>
+</body>
+</html>
